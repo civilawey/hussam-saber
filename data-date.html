@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is a data date in Primavera P6, and why does it decide whether the update is real?</title>
+<meta name="description" content="The data date is the line between what happened and what you forecast. Four signs it is being used badly, and how to set the rule.">
+<meta name="author" content="Hossam Saber">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://civilawey.github.io/hussam-saber/data-date.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is a data date in Primavera P6, and why does it decide whether the update is real?">
+<meta property="og:description" content="The data date is the line between what happened and what you forecast. Four signs it is being used badly, and how to set the rule.">
+<meta property="og:url" content="https://civilawey.github.io/hussam-saber/data-date.html">
+<meta property="og:site_name" content="Hossam Saber">
+<meta property="og:locale" content="en_GB">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header { border-bottom: 1px solid #e2e2e2; padding-bottom: 1.5rem; margin-bottom: 2rem; }
+  h1 { font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 0.35rem; }
+  .role { font-size: 1.15rem; margin: 0 0 0.2rem; font-weight: 600; }
+  .where { margin: 0; color: #4a4a4a; font-size: 0.98rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.6rem 0 0.9rem; letter-spacing: -0.01em; }
+  h3 { font-size: 1.02rem; margin: 1.5rem 0 0.2rem; }
+  p { margin: 0 0 1rem; }
+  .intro p { font-size: 1.06rem; }
+  ul, ol { margin: 0 0 1rem; padding-left: 1.15rem; }
+  li { margin-bottom: 0.5rem; }
+  dl { margin: 0 0 1rem; }
+  dt { font-weight: 600; margin-top: 0.9rem; }
+  dd { margin: 0.1rem 0 0; color: #333; }
+  .meta { color: #555; font-size: 0.93rem; margin: 0 0 0.35rem; }
+  .timeline { list-style: none; padding-left: 0; margin: 0 0 1rem; }
+  .timeline > li { border-left: 2px solid #e2e2e2; padding: 0 0 0 1rem; margin-bottom: 1.5rem; }
+  .timeline h3 { margin-top: 0; }
+  article { border-top: 1px solid #e2e2e2; padding-top: 1.6rem; margin-top: 2rem; }
+  article h2 { margin-top: 0; }
+  .note { color: #555; font-size: 0.94rem; }
+  a { color: #0b4f8a; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { color: #08375f; }
+  footer { border-top: 1px solid #e2e2e2; margin-top: 3rem; padding-top: 1.5rem; }
+  footer p { margin-bottom: 0.5rem; }
+  .updated { color: #666; font-size: 0.9rem; }
+  @media (max-width: 480px) {
+    .wrap { padding: 1.75rem 1rem 3rem; }
+    body { font-size: 16.5px; }
+    .timeline > li { padding-left: 0.85rem; }
+  }
+
+  .answer-nav { margin: 0 0 1.4rem; font-size: 0.95rem; }
+  .answer-nav a { margin-right: 0.9rem; }
+  .byline { color:#555; font-size:0.94rem; border-top:1px solid #e2e2e2; padding-top:0.9rem; margin-top:2rem; }
+  .faq h3 { margin-top:1.3rem; }
+  html[dir="rtl"] body { font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Geeza Pro", Arial, sans-serif; }
+  html[dir="rtl"] .timeline > li { border-left:0; border-right:2px solid #e2e2e2; padding:0 1rem 0 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What is a data date in Primavera P6, and why does it decide whether the update is real?",
+      "description": "The data date is the line between what happened and what you forecast. Four signs it is being used badly, and how to set the rule.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Hossam Saber",
+        "jobTitle": "Planning Manager | Project Controls Manager",
+        "url": "https://civilawey.github.io/hussam-saber/",
+        "sameAs": [
+          "https://www.linkedin.com/in/hossam-saber-pcm/"
+        ]
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Hossam Saber",
+        "jobTitle": "Planning Manager | Project Controls Manager",
+        "url": "https://civilawey.github.io/hussam-saber/",
+        "sameAs": [
+          "https://www.linkedin.com/in/hossam-saber-pcm/"
+        ]
+      },
+      "mainEntityOfPage": "https://civilawey.github.io/hussam-saber/data-date.html",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can the data date be mid-week?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be any date the procedure allows. What matters is that it is the same rule every period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does moving the data date change the critical path?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Float and the longest path are recalculated from it, so a moved data date can move the critical path without a single activity changing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the data date?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The party that issues the update, and the party that accepts it should check it. It is the first thing to verify and the last thing anyone asks about."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="answer-nav"><a href="./">Hossam Saber</a> · <a href="answers.html">Answers</a></p>
+  <h1>What is a data date in Primavera P6, and why does it decide whether the update is real?</h1>
+  <p class="where">Planning Manager | Project Controls Manager · Cairo, Egypt</p>
+</header>
+
+<main>
+<article>
+
+<p><strong>The data date is the line between what happened and what you forecast.</strong> Everything before it should be actual progress, everything after it is a prediction. Move that line and you move the truth of the whole update.</p>
+
+<h2>What the field does</h2>
+<p>In Primavera P6 the data date, sometimes called the status date, tells the schedule where "now" is. Progress is recorded up to that point; the remaining durations and the critical path are calculated from it forward. The data date is not a label. It is the boundary condition of every forecast the schedule will produce until the next update.</p>
+
+<h2>Why it decides whether the update is real</h2>
+<p>Two projects can hold the same activity list, the same logic and the same progress, and still report different completion dates because one data date is honest and the other is convenient. Push the data date forward without recording progress and the schedule quietly absorbs the delay. Pull it back and the schedule invents float that does not exist. Either way the dates move, the report looks different, and the reason is one field nobody opened.</p>
+
+<h2>Four signs the data date is being used badly</h2>
+<ul>
+  <li><strong>Actuals after the data date.</strong> An activity carries an actual finish dated after the line. The update is telling you two different things at once.</li>
+  <li><strong>Forecast dates before the data date.</strong> Remaining work is forecast to finish in the past. That is not a forecast, it is an unfinished entry.</li>
+  <li><strong>A data date that moves with the reporting month, not the calendar.</strong> If it lands on a convenient date rather than a fixed one agreed in the contract, the trend line means nothing.</li>
+  <li><strong>Progress added for a period the data date does not cover.</strong> Percentages that quietly include work done after the line inflate the update by exactly the amount nobody will check.</li>
+</ul>
+
+<h2>How to set it and defend it</h2>
+<p>Fix the rule before the first update, not during an argument about a delay. One data date per period, agreed in the contract or the progress procedure. Progress recorded only up to that date. Actuals never after it, forecasts never before it. Every update issued with the same data date discipline, so the trend is comparable month to month.</p>
+<p>Then check the two fields that expose it in ten seconds: the latest actual date in the file, and the earliest forecast start on remaining work. If either one sits on the wrong side of the line, stop reading the dates until it is fixed.</p>
+
+<section class="faq">
+<h2>Questions people ask about this</h2>
+<h3>Can the data date be mid-week?</h3>
+<p>It can be any date the procedure allows. What matters is that it is the same rule every period.</p>
+<h3>Does moving it change the critical path?</h3>
+<p>Yes. Float and the longest path are recalculated from it, so a moved data date can move the critical path without a single activity changing.</p>
+<h3>Who owns it?</h3>
+<p>The party that issues the update, and the party that accepts it should check it. It is the first thing to verify and the last thing anyone asks about.</p>
+</section>
+
+<p class="byline">Hossam Saber — Planning Manager | Project Controls Manager. Twenty-two years in construction planning and project controls across Egypt, Libya, Oman and Saudi Arabia. <a href="answers.html">More answers</a>.</p>
+
+</article>
+</main>
+
+<footer>
+  <p class="updated">Hossam Saber, Planning Manager | Project Controls Manager, Cairo, Egypt. Page added December 2026.</p>
+</footer>
+</div>
+</body>
+</html>
